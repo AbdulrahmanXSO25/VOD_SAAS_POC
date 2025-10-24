@@ -1,0 +1,24 @@
+# Logs
+*.log
+
+# Dependency directories
+backend/bin/
+backend/vendor/
+frontend/node_modules/
+
+# Build artifacts
+*.out
+*.exe
+*.dll
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Environment / Config
+.env
+.env.*
+
+*/videos
