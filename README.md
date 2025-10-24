@@ -19,3 +19,5 @@ This project consists of two main parts:
 ```bash
 ./start.sh
 ```
+
+Make sure you have ffmpeg installed and shaka packager..
